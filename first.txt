@@ -1,1 +1,26 @@
-first one
+docker --version
+docker images
+docker pull ubuntu
+docker run -it ubuntu
+docker ps
+docker ps -a
+
+docker stop <container_id_or_name>
+docker rm <container_id_or_name>
+docker rmi <image_name>
+
+docker start <container_id_or_name> (start a prev stopped container)
+
+docker logs <container_id_or_name>
+docker exec -it <container_id_or_name> /bin/bash (to run a command inside a running container)
+
+docker stats
+docker --help
+
+EX WORKFLOW:
+docker pull nginx
+docker run -d -p 80:80 nginx
+docker ps
+ACCESS THE APPLICATION VIA LOCALHOST
+docker stop <container_id>
+docker rm <container_id
